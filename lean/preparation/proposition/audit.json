@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "On four vertices, removing a perfect matching from the complete graph leaves a four-cycle. Removing the empty set leaves degree three.",
+      "clause": "source-claim",
+      "conclusion": "The complement consists of a Hamilton cycle precisely when the removed edges form a perfect matching and leave a connected spanning graph.",
+      "definitions": "A spanning cycle is a Hamiltonian closed walk whose edges exhaust the complement graph. Perfectness assigns a unique removed edge to each vertex.",
+      "dependencies": "The equivalence uses finite connected two-regular graphs being cycles, and Mathlib Hamiltonian walks and edge sets express the conclusion.",
+      "hypotheses": "Every vertex has three neighbors and the candidate subset lies in the edge set. The order lower bound four follows from simple cubicity.",
+      "nonvacuity": "The complete graph on four vertices gives witnesses to both sides by removing any of its perfect matchings.",
+      "quantifiers": "For every cubic simple graph and each of its edge subsets, the equivalence is pointwise in that subset.",
+      "scope_and_credit": "This is the first sentence of Chu and Fujita’s Introduction. It addresses each individual edge subset rather than the maximum attainable size.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a41739d926a1a20b2ee87ee512638fce17117fb112d773c4bd4af54b3cce6ab2",
+  "repository": "lean4human/L4H-20261214-061859-2BCE-HamiltonComplement",
+  "reviewer_operation": "site-review-zSE5sVLT9ds-Z5suXjKmYXPk-mGVwedVvFc-HOzuyyQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For every cubic simple graph and each of its edge subsets, the equivalence is pointwise in that subset. A spanning cycle is a Hamiltonian closed walk whose edges exhaust the complement graph. Perfectness assigns a unique removed edge to each vertex. Every vertex has three neighbors and the candidate subset lies in the edge set. The order lower bound four follows from simple cubicity. The complement consists of a Hamilton cycle precisely when the removed edges form a perfect matching and leave a connected spanning graph. On four vertices, removing a perfect matching from the complete graph leaves a four-cycle. Removing the empty set leaves degree three. The complete graph on four vertices gives witnesses to both sides by removing any of its perfect matchings.",
+  "source_digest": "1a9dfec5e6182ffac59bc5a4033127bd340f504aae572c04437eb4c022a21ade",
+  "target_id": "proposition"
+}
