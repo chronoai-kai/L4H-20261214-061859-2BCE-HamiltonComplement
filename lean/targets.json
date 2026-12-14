@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3b191a091057f8257a1208175ed11a288e9c415f3682e2b9b2dc6c44e916342c",
-      "source": {
-        "revision": "9ec3c1d91e4bb3e026d5ef88517aa6c54505ad61",
-        "path": "README.md",
-        "sha256": "1a9dfec5e6182ffac59bc5a4033127bd340f504aae572c04437eb4c022a21ade",
-        "authors": [
-          "Hojin Chu",
-          "Shinya Fujita"
-        ],
-        "locator": "Page 1, Introduction, first sentence",
-        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv December 2026, version one."
-      },
       "reading": {
         "en": {
           "statement": "For every edge subset of a finite simple cubic graph, its spanning edge complement is a Hamilton cycle if and only if the subset is a perfect matching and the complement is connected.",
@@ -36,7 +23,44 @@
           "title": "三正则图中的哈密顿圈与完美匹配的补",
           "value": "该结论逐一刻画边子集。命题三点四给出与指定边有关的最大匹配大小。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A spanning four-cycle in the complete graph on four vertices leaves a perfect matching of two edges.",
+        "correspondence": {
+          "conclusion": "For every edge subset of a finite simple cubic graph, its spanning edge complement is a Hamilton cycle if and only if the subset is a perfect matching and the complement is connected.",
+          "correspondence": "The result characterizes each individual edge subset. Proposition 3.4 gives a maximum size connected to a prescribed edge.",
+          "definitions": "The edge complement is taken inside the given graph on the same vertex set. A perfect matching contains exactly one edge at each vertex.",
+          "hypotheses": "The edge complement is taken inside the given graph on the same vertex set. A perfect matching contains exactly one edge at each vertex.",
+          "reviewer": "site-review-zSE5sVLT9ds-Z5suXjKmYXPk-mGVwedVvFc-HOzuyyQ",
+          "scope": "Page 1, Introduction, first sentence",
+          "source_statement": "A Hamilton cycle in a cubic graph is precisely the complement of a perfect matching whose deletion preserves connectivity."
+        },
+        "dependencies": "Mathlib finite edge sets, graph walks, and deletion connectivity.",
+        "domains": "All finite simple cubic graphs in the indicated connectivity class.",
+        "evidence": {
+          "audit_sha256": "4ab0501c1e176e0114c3572e9b64ddb18238a229d9aa44b446d9cc46b3f7b187",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a41739d926a1a20b2ee87ee512638fce17117fb112d773c4bd4af54b3cce6ab2"
+        },
+        "nonvacuity": "A spanning four-cycle in the complete graph on four vertices leaves a perfect matching of two edges.",
+        "preparer": "site-publication-9ec3c1d91e4bb3e026d5ef88517aa6c54505ad61",
+        "reviewer": "site-review-zSE5sVLT9ds-Z5suXjKmYXPk-mGVwedVvFc-HOzuyyQ",
+        "source_sha256": "1a9dfec5e6182ffac59bc5a4033127bd340f504aae572c04437eb4c022a21ade",
+        "target_digest": "3b191a091057f8257a1208175ed11a288e9c415f3682e2b9b2dc6c44e916342c"
+      },
+      "source": {
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 1, Introduction, first sentence",
+        "path": "README.md",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv December 2026, version one.",
+        "revision": "9ec3c1d91e4bb3e026d5ef88517aa6c54505ad61",
+        "sha256": "1a9dfec5e6182ffac59bc5a4033127bd340f504aae572c04437eb4c022a21ade"
+      },
+      "state": "ready",
+      "target_digest": "3b191a091057f8257a1208175ed11a288e9c415f3682e2b9b2dc6c44e916342c"
     }
   }
 }

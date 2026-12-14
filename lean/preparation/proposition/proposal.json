@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "A Hamilton cycle in a cubic graph is precisely the complement of a perfect matching whose deletion preserves connectivity.",
+      "id": "source-claim",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ (n : ℕ) (G : SimpleGraph (Fin n)), 4 ≤ n →\n    (∀ v, (G.neighborSet v).ncard = 3) →\n    ∀ M : Set (Sym2 (Fin n)), M ⊆ G.edgeSet →\n      (spanningCycle (G.deleteEdges M) ↔\n        perfectEdgeMatching M ∧ (G.deleteEdges M).Connected)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-9ec3c1d91e4bb3e026d5ef88517aa6c54505ad61",
+  "reading": {
+    "en": {
+      "contribution": "The result characterizes each individual edge subset. Proposition 3.4 gives a maximum size connected to a prescribed edge.",
+      "credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv December 2026, version one.",
+      "motivation": "The result characterizes each individual edge subset. Proposition 3.4 gives a maximum size connected to a prescribed edge.",
+      "statement": "For every edge subset of a finite simple cubic graph, its spanning edge complement is a Hamilton cycle if and only if the subset is a perfect matching and the complement is connected.",
+      "title": "Hamilton cycles and perfect matching complements in cubic graphs"
+    },
+    "zh": {
+      "contribution": "该结论逐一刻画边子集。命题三点四给出与指定边有关的最大匹配大小。",
+      "credit": "Hojin Chu 与 Shinya Fujita，《三正则图中的可移除匹配》，二〇二六年十二月首版 arXiv 预印本。",
+      "motivation": "该结论逐一刻画边子集。命题三点四给出与指定边有关的最大匹配大小。",
+      "statement": "在有限简单三正则图中，对任意边子集，其生成补图为哈密顿圈，当且仅当该边子集是完美匹配且补图连通。",
+      "title": "三正则图中的哈密顿圈与完美匹配的补"
+    }
+  },
+  "repository": "lean4human/L4H-20261214-061859-2BCE-HamiltonComplement",
+  "review_scope": {
+    "boundary_cases": "A spanning four-cycle in the complete graph on four vertices leaves a perfect matching of two edges.",
+    "correspondence": {
+      "conclusion": "For every edge subset of a finite simple cubic graph, its spanning edge complement is a Hamilton cycle if and only if the subset is a perfect matching and the complement is connected.",
+      "correspondence": "The result characterizes each individual edge subset. Proposition 3.4 gives a maximum size connected to a prescribed edge.",
+      "definitions": "The edge complement is taken inside the given graph on the same vertex set. A perfect matching contains exactly one edge at each vertex.",
+      "hypotheses": "The edge complement is taken inside the given graph on the same vertex set. A perfect matching contains exactly one edge at each vertex.",
+      "reviewer": "site-review-zSE5sVLT9ds-Z5suXjKmYXPk-mGVwedVvFc-HOzuyyQ",
+      "scope": "Page 1, Introduction, first sentence",
+      "source_statement": "A Hamilton cycle in a cubic graph is precisely the complement of a perfect matching whose deletion preserves connectivity."
+    },
+    "dependencies": "Mathlib finite edge sets, graph walks, and deletion connectivity.",
+    "domains": "All finite simple cubic graphs in the indicated connectivity class.",
+    "nonvacuity": "A spanning four-cycle in the complete graph on four vertices leaves a perfect matching of two edges.",
+    "preparer": "site-publication-9ec3c1d91e4bb3e026d5ef88517aa6c54505ad61",
+    "reviewer": "site-review-zSE5sVLT9ds-Z5suXjKmYXPk-mGVwedVvFc-HOzuyyQ",
+    "source_sha256": "1a9dfec5e6182ffac59bc5a4033127bd340f504aae572c04437eb4c022a21ade",
+    "target_digest": "3b191a091057f8257a1208175ed11a288e9c415f3682e2b9b2dc6c44e916342c"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hojin Chu",
+      "Shinya Fujita"
+    ],
+    "locator": "Page 1, Introduction, first sentence",
+    "path": "README.md",
+    "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv December 2026, version one.",
+    "revision": "9ec3c1d91e4bb3e026d5ef88517aa6c54505ad61",
+    "sha256": "1a9dfec5e6182ffac59bc5a4033127bd340f504aae572c04437eb4c022a21ade"
+  },
+  "source_digest": "1a9dfec5e6182ffac59bc5a4033127bd340f504aae572c04437eb4c022a21ade",
+  "sources": {
+    "README.md": {
+      "sha256": "1a9dfec5e6182ffac59bc5a4033127bd340f504aae572c04437eb4c022a21ade"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen SimpleGraph\n\ndef spanningCycle {V : Type} [DecidableEq V] (G : SimpleGraph V) : Prop :=\n  ∃ v, ∃ p : G.Walk v v, p.IsHamiltonianCycle ∧ ∀ e ∈ G.edgeSet, e ∈ p.edges\n\ndef perfectEdgeMatching {V : Type} (M : Set (Sym2 V)) : Prop :=\n  ∀ v : V, ∃! e, e ∈ M ∧ v ∈ e\n\ndef wishpool_target_prop : Prop :=\n  ∀ (n : ℕ) (G : SimpleGraph (Fin n)), 4 ≤ n →\n    (∀ v, (G.neighborSet v).ncard = 3) →\n    ∀ M : Set (Sym2 (Fin n)), M ⊆ G.edgeSet →\n      (spanningCycle (G.deleteEdges M) ↔\n        perfectEdgeMatching M ∧ (G.deleteEdges M).Connected)\n",
+    "state": "preparing",
+    "target_digest": "3b191a091057f8257a1208175ed11a288e9c415f3682e2b9b2dc6c44e916342c"
+  },
+  "target_id": "proposition"
+}
