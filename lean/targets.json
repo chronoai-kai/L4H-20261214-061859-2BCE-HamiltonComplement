@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-061859-2BCE-HamiltonComplement",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3b191a091057f8257a1208175ed11a288e9c415f3682e2b9b2dc6c44e916342c",
+      "source": {
+        "revision": "9ec3c1d91e4bb3e026d5ef88517aa6c54505ad61",
+        "path": "README.md",
+        "sha256": "1a9dfec5e6182ffac59bc5a4033127bd340f504aae572c04437eb4c022a21ade",
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 1, Introduction, first sentence",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv December 2026, version one."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every edge subset of a finite simple cubic graph, its spanning edge complement is a Hamilton cycle if and only if the subset is a perfect matching and the complement is connected.",
+          "title": "Hamilton cycles and perfect matching complements in cubic graphs",
+          "value": "The result characterizes each individual edge subset. Proposition 3.4 gives a maximum size connected to a prescribed edge."
+        },
+        "zh": {
+          "statement": "在有限简单三正则图中，对任意边子集，其生成补图为哈密顿圈，当且仅当该边子集是完美匹配且补图连通。",
+          "title": "三正则图中的哈密顿圈与完美匹配的补",
+          "value": "该结论逐一刻画边子集。命题三点四给出与指定边有关的最大匹配大小。"
+        }
+      }
+    }
+  }
 }
